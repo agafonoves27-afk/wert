@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Oh, Really?</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #1a1a1a;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #e0e0e0;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.8rem;
+      line-height: 1.4;
+      max-width: 90%;
+      text-shadow: 0 0 15px rgba(0, 200, 255, 0.6);
+      animation: fadeIn 2s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Маленькая пасхалка: медведь исчезает */
+    body::before {
+      content: "🐻";
+      position: absolute;
+      top: 20px;
+      font-size: 4rem;
+      opacity: 0.3;
+      animation: bearDisappear 5s forwards;
+    }
+    @keyframes bearDisappear {
+      0%, 80% { opacity: 0.3; }
+      100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>You think we live in the taiga and ride bears?</h1>
+</body>
+</html>
